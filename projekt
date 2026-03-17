@@ -1,0 +1,454 @@
+Projekt: Marketplace pro digitální produkty (něco jako Etsy)
+1. Hlavní myšlenka
+
+Cílem je vytvořit online marketplace zaměřený pouze na digitální produkty.
+
+Příklady produktů:
+
+Canva templates
+
+Notion templates
+
+Lightroom presety
+
+Ebooky
+
+Digitální planners
+
+AI prompty
+
+Grafika
+
+Fonts
+
+UI kits
+
+3D modely
+
+Hudba
+
+Stock videa
+
+Software scripts
+
+Platforma bude fungovat podobně jako Etsy, ale pouze pro digitální produkty.
+
+2. Jak bude business fungovat
+Tvůrci (Creators)
+
+Registrují se zdarma
+
+Nahrají digitální produkt
+
+Zaplatí 0.05 USD listing fee
+
+Nastaví cenu produktu
+
+Při prodeji platforma vezme např. 10–20 % provizi
+
+Zákazníci
+
+Prohlížejí marketplace
+
+Kupují digitální produkty
+
+Po zaplacení dostanou download
+
+Majitel platformy
+
+Může nahrávat své vlastní produkty
+
+Vydělává:
+
+listing fee
+
+provize z prodejů
+
+3. Hlavní funkce webu
+1️⃣ Marketplace
+
+homepage s produkty
+
+kategorie
+
+vyhledávání
+
+filtry
+
+hodnocení
+
+trending produkty
+
+2️⃣ Produktová stránka
+
+Každý produkt má vlastní stránku:
+
+název
+
+popis
+
+obrázky
+
+preview
+
+cena
+
+tlačítko koupit
+
+autor
+
+hodnocení
+
+related products
+
+3️⃣ Stránky tvůrců
+
+Každý tvůrce dostane automaticky vlastní stránku, např:
+
+site.com/creator/john-doe
+
+Obsah:
+
+profil
+
+bio
+
+portfolio
+
+produkty
+
+Důležité
+
+Tyto stránky musí být SEO optimalizované, aby se zobrazovaly ve vyhledávání Google.
+
+4️⃣ Dashboard pro tvůrce
+
+Tvůrce může:
+
+nahrávat produkty
+
+upravovat produkty
+
+sledovat prodeje
+
+sledovat earnings
+
+spravovat profil
+
+5️⃣ Dashboard pro zákazníky
+
+Zákazník může:
+
+vidět zakoupené produkty
+
+stáhnout soubory
+
+napsat review
+
+spravovat účet
+
+6️⃣ Admin panel
+
+Admin může:
+
+vidět všechny uživatele
+
+schvalovat produkty
+
+mazat produkty
+
+vidět statistiky
+
+vidět tržby
+
+spravovat kategorie
+
+4. Vícejazyčný web
+
+Web bude multilingual.
+
+Primární jazyk:
+
+🇬🇧 English
+
+Další jazyky:
+
+🇩🇪 German
+
+🇪🇸 Spanish
+
+🇫🇷 French
+
+🇮🇹 Italian
+
+🇵🇹 Portuguese
+
+Použít systém:
+
+i18n translation
+
+5. SEO
+
+Každý produkt a creator page musí mít:
+
+SEO title
+
+meta description
+
+SEO URL
+
+sitemap
+
+structured data
+
+Příklad URL:
+
+site.com/product/notion-business-template
+
+Creator page:
+
+site.com/creator/john-doe
+6. Platební systém
+
+Použít:
+
+Stripe
+
+Funkce:
+
+checkout
+
+marketplace payments
+
+payout tvůrcům
+
+Použít:
+
+Stripe Connect
+
+7. Backend (důležité)
+
+Cursor AI pomůže s frontendem, ale backend musí být správně navržen.
+
+Doporučený stack:
+
+Backend
+
+Node.js
+
+Framework:
+
+NestJS
+
+Proč:
+
+strukturovaný backend
+
+škálovatelný
+
+vhodný pro marketplace
+
+Databáze
+
+PostgreSQL
+
+Hostování:
+
+Supabase
+nebo
+
+Neon
+
+Storage pro soubory
+
+digitální produkty musí být uložené bezpečně
+
+Použít:
+
+AWS S3
+
+nebo
+
+Cloudflare R2
+
+Autentifikace
+
+Použít:
+
+Supabase Auth
+
+nebo
+
+Auth0
+
+8. Frontend
+
+Frontend může bratr dělat přes Cursor AI.
+
+Použít:
+
+Next.js
+
+Proč:
+
+SEO
+
+rychlost
+
+server side rendering
+
+ideální pro marketplace
+
+UI framework
+
+TailwindCSS
+
+9. Doporučená architektura
+
+Frontend
+
+Next.js
+Tailwind
+Stripe
+i18n
+
+Backend
+
+NestJS
+PostgreSQL
+Stripe
+Supabase Auth
+S3 storage
+
+Hosting
+
+Vercel (frontend)
+Railway / Render (backend)
+Supabase (database)
+Cloudflare (CDN)
+10. Template který může rovnou použít
+
+Místo programování od nuly může použít marketplace template.
+
+Doporučený template
+Next.js marketplace template
+
+Vyhledat:
+
+Next.js marketplace template
+
+Velmi dobré jsou:
+
+1️⃣ MedusaJS
+
+Headless ecommerce
+
+https://medusajs.com
+
+Výhody:
+
+marketplace funkce
+
+payments
+
+produkty
+
+API
+
+2️⃣ Next.js SaaS template
+
+Například:
+
+SaaS Pegasus
+
+nebo
+
+Next.js SaaS boilerplate
+3️⃣ Open source Etsy clone
+
+Github:
+
+etsy clone nextjs
+11. Minimální verze (MVP)
+
+Nejdřív udělat jednoduchou verzi.
+
+MVP musí mít:
+
+✔ registrace
+✔ login
+✔ upload produktu
+✔ marketplace
+✔ nákup produktu
+✔ download po zaplacení
+✔ creator page
+
+12. Budoucí funkce
+
+Později přidat:
+
+affiliate program
+
+AI search
+
+AI tagování produktů
+
+trending algoritmus
+
+doporučování produktů
+
+mobilní aplikaci
+
+13. Monetizace
+
+Platforma vydělává:
+
+1️⃣ listing fee (0.05 USD)
+
+2️⃣ provize z prodeje (10–20%)
+
+3️⃣ vlastní produkty
+
+14. Velmi důležité
+
+Digitální produkty musí mít:
+
+secure download link
+
+limited download
+
+anti sharing
+
+15. Shrnutí pro programátora
+
+Cíl:
+
+Vytvořit globální marketplace pro digitální produkty, kde tvůrci mohou prodávat své digitální soubory a platforma bere provizi.
+
+Technologie:
+
+Frontend
+
+Next.js
+
+Tailwind
+
+Stripe
+
+Backend
+
+NestJS
+
+PostgreSQL
+
+Supabase
+
+Storage
+
+AWS S3
+
+Hosting
+
+Vercel
+
+Railway
